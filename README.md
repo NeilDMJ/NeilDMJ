@@ -1,5 +1,7 @@
 # Hola, soy Dante 👋
 
+<img src="assets/intro.svg" alt="Estudiante en la UTM · Desarrollador Angular · Java con Spring Boot · Del hardware a la web">
+
 Soy estudiante de la **Universidad Tecnológica de la Mixteca (UTM)** y desarrollador en **Angular** y **Java con Spring Boot**.
 
 Me gusta entender cómo funcionan las cosas en todos los niveles: desde un procesador RISC-V en VHDL y juegos en ensamblador hasta aplicaciones web y móviles.
@@ -42,3 +44,10 @@ Me gusta entender cómo funcionan las cosas en todos los niveles: desde un proce
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
+
+## Mis contribuciones
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NeilDMJ/NeilDMJ/output/serpiente-oscura.svg">
+  <img src="https://raw.githubusercontent.com/NeilDMJ/NeilDMJ/output/serpiente.svg" alt="Serpiente animada que recorre mi gráfica de contribuciones">
+</picture>
