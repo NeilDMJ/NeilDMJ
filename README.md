@@ -1,5 +1,7 @@
 # Hola, soy Dante 👋
 
+Soy estudiante de la **Universidad Tecnológica de la Mixteca (UTM)** y desarrollador en **Angular** y **Java con Spring Boot**.
+
 Me gusta entender cómo funcionan las cosas en todos los niveles: desde un procesador RISC-V en VHDL y juegos en ensamblador hasta aplicaciones web y móviles.
 
 ## Proyectos destacados
@@ -20,6 +22,10 @@ Me gusta entender cómo funcionan las cosas en todos los niveles: desde un proce
 | [**RPP-ConsoleGame**](https://github.com/NeilDMJ/RPP-ConsoleGame) | Consola de videojuegos con pantalla táctil y sensor de movimiento | MicroPython, Pico W |
 
 ## Con qué trabajo
+
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![Java](https://img.shields.io/badge/Java-E76F00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
